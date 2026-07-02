@@ -5,7 +5,7 @@ README inicial do perfil
 Sou estudante de tecnologia e uso este GitHub como registro da minha evolução prática em programação.
 
 Aqui você vai encontrar principalmente:
-- códigos em **C**, desenvolvidos em contexto acadêmico
+- códigos em **C** e **python**, desenvolvidos em contexto acadêmico
 - estudos e exercícios feitos para compreender fundamentos
 - projetos simples, focados mais em aprender do que em “embelezar” código
 
